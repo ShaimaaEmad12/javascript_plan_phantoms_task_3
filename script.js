@@ -1,3 +1,18 @@
+//task 1
+let isPassed=true;
+let hasDocs=true;
+let isBanned=false;
+console.log(isPassed && hasDocs && !isBanned);
+console.log(isPassed || false);
+// falsy and truthy
+let emptyName="";
+let studentName="ahmed";
+console.log(emptyName && studentName);
+console.log(emptyName || studentName);
+console.log('\n');
+
+//task 1
+
 let num=prompt('what is your num ?')
 if(num %2==0){
 document.write('even');
@@ -6,6 +21,7 @@ else{
 document.write('odd');
 }
 document.write('<br>')
+
 //task 2
 let result=prompt('wha is your result?')
 if(result>=100||result<0){
