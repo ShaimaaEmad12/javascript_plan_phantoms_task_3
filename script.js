@@ -58,9 +58,25 @@ else
     }
 
 
-document.write('<br>')
-
+document.write('<br>');
 //task 4
+for(let i=1; i<=100; i++){
+  if(i%3==0 && i%5==0){
+    console.log('FizzBuzz');
+  }
+    else if(i%3==0){
+        console.log('Fizz');
+    }
+    else if(i%5==0){
+        console.log('Buzz');
+    }
+    else{
+        console.log(i);
+    }
+}
+console.log('\n');
+
+//task 5
 let day = Number(prompt('Enter the number of the day?'));
 switch(day){
      case 1:
